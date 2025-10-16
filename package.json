@@ -1,0 +1,13 @@
+{
+  "name": "reunion-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Keyword-only WhatsApp bot for Salawe: Reuni 25 Tahun SMUNDA Bogor Angkatan 2000",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.21.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

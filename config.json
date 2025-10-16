@@ -1,0 +1,93 @@
+{
+  "bot_name": "SalawAI",
+  "language": "id",
+  "cooldown_ms": 3000,
+  "ai_fallback_enabled": false,
+  "event": {
+    "name": "Salawe: Reuni 25 Tahun SMUNDA Bogor Angkatan 2000",
+    "date": "9 November 2025",
+    "time": "11.00 - 17.00",
+    "venue": "Full Belly Eats, Bogor",
+    "address": "Jl. Kaum Sari No.1, Cibuluh, Kec. Bogor Utara, Kota Bogor, Jawa Barat 16151",
+    "dresscode": "JEANS + BAJU JERSEY Abu-abu Muda (Jersey diberikan saat pendaftaran ulang). Untuk wanita berhijab: gunakan warna abu-abu dan manset karena jersey berlengan pendek.",
+    "registration_link": "https://salawe.buatsemua.id/#pendaftaran",
+    "images": [
+      "https://salawe.buatsemua.id/assets/img/seragam.jpg",
+      "https://salawe.buatsemua.id/assets/img/dresscode.png"
+    ]
+  },
+  "payment": {
+    "reg_bank": "Bank BSI",
+    "reg_account": "7297077238",
+    "reg_name": "Dian Sri Wahyuni",
+    "donation_bank": "Bank Mandiri",
+    "donation_account": "1330007739535",
+    "donation_name": "ASTRI KAMALIA"
+  },
+  "contact": "panitia: https://salawe.buatsemua.id/#kontak",
+  "faqs": [
+    {
+      "keywords": [
+        "tanggal reuni",
+        "kapan reuni",
+        "reunion date",
+        "reuni tanggal",
+        "tanggal"
+      ],
+      "answer": "📅 Tanggal Reuni: *9 November 2025*.\nWaktu: 11.00 - 17.00.\nTempat: Full Belly Eats, Bogor.\nInfo lebih lanjut: https://salawe.buatsemua.id/#pendaftaran"
+    },
+    {
+      "keywords": [
+        "tempat",
+        "lokasi",
+        "alamat"
+      ],
+      "answer": "📍 Tempat & Alamat:\nFull Belly Eats, Bogor\nJl. Kaum Sari No.1, Cibuluh, Kec. Bogor Utara, Kota Bogor, Jawa Barat 16151"
+    },
+    {
+      "keywords": [
+        "dress code",
+        "dresscode",
+        "pakai apa",
+        "baju",
+        "jersey"
+      ],
+      "answer": "👕 Dress Code: JEANS + BAJU JERSEY Abu-abu Muda.\nJersey akan diberikan saat pendaftaran ulang. Untuk wanita berhijab, mohon gunakan manset dan warna abu-abu."
+    },
+    {
+      "keywords": [
+        "pendaftaran",
+        "daftar",
+        "registrasi",
+        "link pendaftaran"
+      ],
+      "answer": "🔗 Pendaftaran: silakan daftar melalui: https://salawe.buatsemua.id/#pendaftaran\nPembayaran pendaftaran transfer ke Bank BSI No. Rek: 7297077238 a.n. Dian Sri Wahyuni (gunakan kode unik di akhir jumlah transfer)."
+    },
+    {
+      "keywords": [
+        "rekening",
+        "transfer",
+        "no rekening",
+        "rekening pendaftaran"
+      ],
+      "answer": "🏦 Rekening Pendaftaran: Bank BSI\nNo. Rekening: 7297077238\nAtas Nama: Dian Sri Wahyuni\n\nUntuk donasi:\nBank Mandiri 1330007739535 a.n. ASTRI KAMALIA"
+    },
+    {
+      "keywords": [
+        "website",
+        "situs",
+        "link",
+        "website reunion"
+      ],
+      "answer": "🌐 Official: https://salawe.buatsemua.id/#pendaftaran"
+    },
+    {
+      "keywords": [
+        "who are you",
+        "siapa kamu",
+        "bot"
+      ],
+      "answer": "Hai! Saya *SalawAI*, asisten otomatis reuni SMUNDA. Saya bantu info seputar reuni (tanggal, tempat, pendaftaran, dress code, dll)."
+    }
+  ]
+}
